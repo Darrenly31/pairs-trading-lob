@@ -1,0 +1,9 @@
+# Python 3.12.  Install with:  uv pip install -r requirements.txt
+alpaca-py==0.43.5             # Alpaca market data (minute bars + SIP tick data)
+pandas==3.0.3
+numpy==2.5.1
+scipy==1.18.0                 # rank correlations, bootstrap CIs in research/
+statsmodels==0.14.6           # Engle-Granger cointegration test
+matplotlib==3.11.0            # figures
+pyarrow==25.0.0               # tick data: quotes/trades are too large for CSV
+pandas_market_calendars==5.4.0

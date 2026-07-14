@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Secrets
+.env
+
+# Market data — large, regenerable from Alpaca (see README)
+stock_data/
+*.parquet
+*.joblib
+
+# Intermediate research outputs — regenerable by the pipeline.
+# figures/ is committed (the results are the point); results/ CSVs are not.
+results/
+*.bak
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
+
+# Agent scaffolding
+CLAUDE.md
+.claude/
